@@ -1,3 +1,5 @@
 Santosh
 Python
 Learned about github remote repositories
+
+I found git init as a useful command as it is used to initialize 
